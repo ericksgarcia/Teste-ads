@@ -1,0 +1,12 @@
+{
+  "narrador":  {"id": "voice_spevrq4ilm4m", "tipo": "voice design", "uso": "Salmos do dia, versículos, momentos de oração",
+                "prompt": "A deep, warm and serene Brazilian male narrator in his 50s, speaking Brazilian Portuguese with a calm, reverent, intimate tone, like reading a psalm by candlelight. Rich low resonance, soft and comforting, never theatrical."},
+  "vovo_rosa": {"id": "voice_ovmhlrjl6tuu", "tipo": "voice design", "uso": "Anfitriã do canal; conta as histórias bíblicas",
+                "prompt": "A sweet, loving Brazilian grandmother in her early 70s from the interior of São Paulo, speaking Brazilian Portuguese with a gentle, cozy, slightly husky voice. She tells Bible stories to her grandchildren with tenderness, warmth and a soft smile in her voice, unhurried but engaging, like a bedtime story."},
+  "jesus":     {"id": "pt-br-storyteller-10", "tipo": "biblioteca", "uso": "Falas curtas de Jesus nas histórias", "descricao": "56 anos, envolvente e empático"},
+  "maria":     {"id": "pt-br-storyteller-9",  "tipo": "biblioteca", "uso": "Falas de Maria", "descricao": "voz feminina calorosa e envolvente"},
+  "jose":      {"id": "pt-br-podcaster-9",    "tipo": "biblioteca", "uso": "Falas de José", "descricao": "texturizada, ressonante e tranquila"},
+  "davi":      {"id": "pt-br-storyteller-6",  "tipo": "biblioteca", "uso": "Falas do jovem Davi", "descricao": "jovem, leve e encorajadora"},
+  "moises":    {"id": "pt-br-concierge-3",    "tipo": "biblioteca", "uso": "Falas de Moisés", "descricao": "62 anos, ressonante"},
+  "pedro":     {"id": "pt-br-storyteller-2",  "tipo": "biblioteca", "uso": "Falas de Pedro", "descricao": "envolvente, popular"}
+}

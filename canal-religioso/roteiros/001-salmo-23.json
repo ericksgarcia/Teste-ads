@@ -1,0 +1,66 @@
+{
+ "id": "001-salmo-23",
+ "formato": "salmo_do_dia",
+ "titulo": "Salmo 23 — para o coração cansado",
+ "duracao_alvo": 20,
+ "personagem": "davi",
+ "texto_gancho_tela": "Cansado hoje?\nNão pule esse vídeo",
+ "silencio_inicial": 0.1,
+ "falas": [
+  {
+   "voz": "narrador",
+   "estilo": "intimate and soft, speaking at a brisk, flowing pace",
+   "texto": "Se o seu coração está cansado... esse salmo é pra você.",
+   "legenda": "Se o seu coração está cansado… esse salmo é pra você.",
+   "pausa_depois": 0.25
+  },
+  {
+   "voz": "narrador",
+   "estilo": "calm and warm, speaking at a brisk, flowing pace",
+   "texto": "O Senhor é o meu pastor, e NADA me faltará.",
+   "legenda": "O Senhor é o meu pastor, e nada me faltará.",
+   "pausa_depois": 0.2
+  },
+  {
+   "voz": "narrador",
+   "estilo": "calm and warm, speaking at a brisk, flowing pace",
+   "texto": "Ele renova as minhas forças.",
+   "legenda": "Ele renova as minhas forças.",
+   "pausa_depois": 0.2
+  },
+  {
+   "voz": "narrador",
+   "estilo": "moving, quietly confident, speaking at a brisk, flowing pace",
+   "texto": "Mesmo no vale mais escuro, eu não tenho medo... porque Ele está COMIGO.",
+   "legenda": "Mesmo no vale mais escuro, eu não tenho medo… porque Ele está comigo.",
+   "pausa_depois": 0.3
+  },
+  {
+   "voz": "narrador",
+   "estilo": "warm and inviting, speaking at a brisk, flowing pace",
+   "texto": "Se você crê, escreve amém, e manda pra quem precisa ouvir isso hoje.",
+   "legenda": "Se você crê, escreve AMÉM 🙏 e manda pra quem precisa ouvir isso hoje.",
+   "pausa_depois": 0.15
+  }
+ ],
+ "selo": "SALMO DO DIA • 23",
+ "climas": [
+  [
+   0,
+   "aurora"
+  ],
+  [
+   9.4,
+   "vale"
+  ],
+  [
+   12.9,
+   "luz"
+  ],
+  [
+   15.8,
+   "convite"
+  ]
+ ],
+ "duracao_gancho": 3.3
+}

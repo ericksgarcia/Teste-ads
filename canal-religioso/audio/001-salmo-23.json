@@ -1,0 +1,40 @@
+{
+ "duracao": 20.852,
+ "falas": [
+  {
+   "i": 0,
+   "inicio": 0.1,
+   "fim": 3.547,
+   "texto": "Se o seu coração está cansado… esse salmo é pra você.",
+   "voz": "narrador"
+  },
+  {
+   "i": 1,
+   "inicio": 3.797,
+   "fim": 7.237,
+   "texto": "O Senhor é o meu pastor, e nada me faltará.",
+   "voz": "narrador"
+  },
+  {
+   "i": 2,
+   "inicio": 7.437,
+   "fim": 9.174,
+   "texto": "Ele renova as minhas forças.",
+   "voz": "narrador"
+  },
+  {
+   "i": 3,
+   "inicio": 9.374,
+   "fim": 15.535,
+   "texto": "Mesmo no vale mais escuro, eu não tenho medo… porque Ele está comigo.",
+   "voz": "narrador"
+  },
+  {
+   "i": 4,
+   "inicio": 15.835,
+   "fim": 20.702,
+   "texto": "Se você crê, escreve AMÉM 🙏 e manda pra quem precisa ouvir isso hoje.",
+   "voz": "narrador"
+  }
+ ]
+}
