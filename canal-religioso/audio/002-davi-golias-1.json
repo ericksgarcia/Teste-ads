@@ -1,0 +1,40 @@
+{
+ "duracao": 18.682,
+ "falas": [
+  {
+   "i": 0,
+   "inicio": 0.1,
+   "fim": 4.074,
+   "texto": "Um menino derrubou um gigante. Mas ninguém conta o que ele fez antes.",
+   "voz": "narrador"
+  },
+  {
+   "i": 1,
+   "inicio": 4.324,
+   "fim": 8.115,
+   "texto": "Golias gritava todo dia, e o exército inteiro tremia.",
+   "voz": "narrador"
+  },
+  {
+   "i": 2,
+   "inicio": 8.315,
+   "fim": 11.289,
+   "texto": "Davi era só um pastor, levando pão pros irmãos.",
+   "voz": "narrador"
+  },
+  {
+   "i": 3,
+   "inicio": 11.489,
+   "fim": 16.018,
+   "texto": "Até ouvir o gigante desafiar Deus… e algo nele mudou.",
+   "voz": "narrador"
+  },
+  {
+   "i": 4,
+   "inicio": 16.318,
+   "fim": 18.532,
+   "texto": "Parte 2 amanhã 🙏 Segue pra não perder!",
+   "voz": "narrador"
+  }
+ ]
+}

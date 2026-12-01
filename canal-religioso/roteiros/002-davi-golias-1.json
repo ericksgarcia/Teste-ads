@@ -1,0 +1,105 @@
+{
+ "id": "002-davi-golias-1",
+ "formato": "historia",
+ "titulo": "Davi e Golias — Parte 1",
+ "duracao_alvo": 20,
+ "personagem": "davi",
+ "texto_gancho_tela": "Ninguém conta\no que ele fez antes",
+ "selo": "HISTÓRIA • PARTE 1",
+ "duracao_gancho": 3.0,
+ "silencio_inicial": 0.1,
+ "falas": [
+  {
+   "voz": "narrador",
+   "estilo": "intriguing and a little urgent, speaking at a brisk, flowing pace",
+   "texto": "Um menino derrubou um gigante. Mas ninguém conta o que ele fez ANTES.",
+   "legenda": "Um menino derrubou um gigante. Mas ninguém conta o que ele fez antes.",
+   "pausa_depois": 0.25
+  },
+  {
+   "voz": "narrador",
+   "estilo": "tense and dramatic, speaking at a brisk, flowing pace",
+   "texto": "Golias gritava todo dia, e o exército inteiro tremia.",
+   "legenda": "Golias gritava todo dia, e o exército inteiro tremia.",
+   "pausa_depois": 0.2
+  },
+  {
+   "voz": "narrador",
+   "estilo": "gentle and warm, speaking at a brisk, flowing pace",
+   "texto": "Davi era só um pastor, levando pão pros irmãos.",
+   "legenda": "Davi era só um pastor, levando pão pros irmãos.",
+   "pausa_depois": 0.2
+  },
+  {
+   "voz": "narrador",
+   "estilo": "building intensity, quietly determined, speaking at a brisk, flowing pace",
+   "texto": "Até ouvir o gigante desafiar Deus... <short pause> e algo nele mudou.",
+   "legenda": "Até ouvir o gigante desafiar Deus… e algo nele mudou.",
+   "pausa_depois": 0.3
+  },
+  {
+   "voz": "narrador",
+   "estilo": "warm and inviting, speaking at a brisk, flowing pace",
+   "texto": "Parte dois amanhã. Segue pra não perder!",
+   "legenda": "Parte 2 amanhã 🙏 Segue pra não perder!",
+   "pausa_depois": 0.15
+  }
+ ],
+ "cenas_ia": [
+  {
+   "id": "s1_menino",
+   "inicio": 0.1,
+   "frames": 77,
+   "seed": 11,
+   "refs": [
+    "davi"
+   ],
+   "imagem": "Cinematic vertical frame in the same stylized 3D animated feature-film style as the references. The young shepherd boy from image 1 (same face, curly reddish-brown hair, freckles, sheepskin vest over a beige tunic, rope belt) stands small and brave in a wide dusty valley at dawn, seen from a low angle, and far behind him in the mist looms the huge dark silhouette of an armored giant warrior with a spear. Dramatic golden backlight, wide shot. Keep the character's face and outfit exactly as in image 1. Composition: subjects in the lower two thirds, calm open sky or background in the upper third. No text.",
+   "movimento": "The camera slowly pushes in toward the boy, he stands firm as wind moves his hair and tunic, dust and mist drift across the valley, the giant silhouette looms in the fog behind him."
+  },
+  {
+   "id": "s2_golias",
+   "inicio": 4.32,
+   "frames": 73,
+   "seed": 21,
+   "refs": [
+    "davi"
+   ],
+   "imagem": "Cinematic vertical frame in the same stylized 3D animated feature-film style as the references. A towering giant warrior named Goliath in heavy bronze armor and a bronze helmet, holding a huge spear, shouts across a rocky valley; in the foreground small soldiers in simple tunics and leather helmets cower and tremble, holding their shields. Harsh warm sunset light, dust in the air. Wide dramatic shot, giant in the center, open sky above. No text.",
+   "movimento": "The giant bellows and shakes his huge spear, the frightened soldiers step back and tremble behind their shields, dust and wind blow across the valley, slow camera push-in."
+  },
+  {
+   "id": "s3_pastor",
+   "inicio": 8.31,
+   "frames": 65,
+   "seed": 31,
+   "refs": [
+    "davi"
+   ],
+   "imagem": "Cinematic vertical frame in the same stylized 3D animated feature-film style as the references. The young shepherd boy from image 1 (same face, curly reddish-brown hair, freckles, sheepskin vest over a beige tunic, rope belt) walks on a dusty road at golden hour carrying a basket of bread and a small cloth bag, smiling kindly, green hills and a distant army camp behind him. Wide shot. Keep the character's face and outfit exactly as in image 1. Composition: subjects in the lower two thirds, calm open sky or background in the upper third. No text.",
+   "movimento": "He walks steadily along the road carrying the basket with a gentle smile, his tunic and hair sway in the breeze, dust rises softly behind his sandals, the camera tracks backward in front of him."
+  },
+  {
+   "id": "s4_muda",
+   "inicio": 11.49,
+   "frames": 85,
+   "seed": 41,
+   "refs": [
+    "davi"
+   ],
+   "imagem": "Cinematic vertical frame in the same stylized 3D animated feature-film style as the references. The young shepherd boy from image 1 (same face, curly reddish-brown hair, freckles, sheepskin vest over a beige tunic, rope belt) in a close-up portrait, his face now serious and determined, eyes narrowed and shining with courage, a warm golden light rising across his face, behind him out of focus the giant warrior and soldiers in the valley. Medium close-up, face in the lower half of the frame, soft out-of-focus sky above. No text.",
+   "movimento": "His expression slowly changes from worried to fierce and determined, his eyes sharpen, warm golden light grows on his face, the blurred valley behind moves slightly, slow cinematic push-in."
+  },
+  {
+   "id": "s5_pedras",
+   "inicio": 16.32,
+   "frames": 65,
+   "seed": 51,
+   "refs": [
+    "davi"
+   ],
+   "imagem": "Cinematic vertical frame in the same stylized 3D animated feature-film style as the references. The young shepherd boy from image 1 (same face, curly reddish-brown hair, freckles, sheepskin vest over a beige tunic, rope belt) kneels beside a clear stream and picks up smooth stones from the water, five stones lined up on a flat rock, a leather sling at his belt, soft golden evening light, looking up toward the distance with a serious, determined look. Medium shot. Keep the character's face and outfit exactly as in image 1. Composition: subjects in the lower two thirds, calm open sky or background in the upper third. No text.",
+   "movimento": "He picks a smooth stone from the stream, turns it in his fingers, then looks up toward the horizon with steady determination, water ripples, grass sways, golden light shimmers, slow push-in."
+  }
+ ]
+}
