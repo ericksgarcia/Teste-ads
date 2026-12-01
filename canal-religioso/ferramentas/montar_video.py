@@ -151,6 +151,23 @@ def texto_centro(txt, y, tam, cor=BRANCO, fundo=None):
             d.text((x, yy), l, font=f, fill=cor, stroke_width=8, stroke_fill=(20, 16, 12))
     return img
 
+# ---------------------------------------------------------------- clipes de IA
+class Clipe:
+    """Clipe de cena gerado pelo Wan (quadros PNG a 16 fps) → interpolado a 30 fps e ampliado para 1080x1920."""
+    def __init__(self, pasta_quadros, cache):
+        self.mp4 = cache
+        if not os.path.exists(cache):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", "16", "-i", os.path.join(pasta_quadros, "%03d.png"),
+                            "-vf", f"minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,scale={W}:{H}:flags=lanczos,unsharp=5:5:0.5",
+                            "-c:v", "libx264", "-crf", "14", "-preset", "fast", "-pix_fmt", "yuv420p", cache], check=True)
+        import cv2; self.cap = cv2.VideoCapture(cache); self.n = -1; self.ultimo = None
+    def quadro(self, i):
+        while self.n < i:
+            ok, f = self.cap.read()
+            if not ok: break
+            self.ultimo = f[:, :, ::-1].astype(np.float32); self.n += 1
+        return self.ultimo
+
 # ---------------------------------------------------------------- principal
 def main(roteiro, audio, saida):
     rot = json.load(open(roteiro, encoding="utf-8"))
@@ -177,6 +194,14 @@ def main(roteiro, audio, saida):
     brilho = pers.split()[3].filter(ImageFilter.GaussianBlur(40))
 
     cenas = [(c["inicio"], Image.open(os.path.join(RAIZ, c["imagem"])).convert("RGB")) for c in rot.get("cenas", [])]
+    clipes = []
+    if rot.get("cenas_ia") and rot.get("usar_clipes", True):
+        pasta = os.path.join(RAIZ, "cenas", rot["id"])
+        for c in rot["cenas_ia"]:
+            clipes.append([c["inicio"], Clipe(os.path.join(pasta, c["id"]), os.path.join(pasta, c["id"] + "_30fps.mp4"))])
+    XF = 0.3  # crossfade entre cenas (s)
+    yy = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    VINHETA = 1 - 0.38 * np.clip(1 - yy / 0.55, 0, 1) ** 1.5   # escurece o topo, onde ficam legenda e selo
     part = Particulas(); pals = palavras_com_tempo(falas); bls = blocos(pals)
     gancho = rot.get("texto_gancho_tela", ""); selo = rot.get("selo", "")
     t_gancho = float(rot.get("duracao_gancho", 2.6))
@@ -185,7 +210,14 @@ def main(roteiro, audio, saida):
                             "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", saida + ".video.mp4"], stdin=subprocess.PIPE)
     for n in range(N):
         t = n / FPS
-        if cenas:
+        if clipes:
+            k = max(i for i, (t0, _) in enumerate(clipes) if t0 <= t)
+            t0, cl = clipes[k]; base = cl.quadro(int((t - t0) * FPS))
+            if k + 1 < len(clipes) and t > clipes[k + 1][0] - XF:
+                t1, cl2 = clipes[k + 1]; a = suave((t - (t1 - XF)) / XF)
+                base = base * (1 - a) + cl2.quadro(0) * a
+            base = base * VINHETA
+        elif cenas:
             idx = max(i for i, (t0, _) in enumerate(cenas) if t0 <= t) if any(t0 <= t for t0, _ in cenas) else 0
             t0 = cenas[idx][0]; nxt = cenas[idx + 1][0] if idx + 1 < len(cenas) else dur
             z = 1.04 + 0.08 * (t - t0) / max(0.1, nxt - t0)
@@ -196,9 +228,10 @@ def main(roteiro, audio, saida):
             top, bot = paleta(t); base = ceu(top, bot, t)
             base = np.minimum(255, base + raios(t, 70 * claridade(t)))
         cl = claridade(t)
-        base = part.desenhar(base, t, (255, 236, 190) if cl > 0.5 else (170, 190, 255), 0.35 + 0.3 * cl)
+        if not clipes:
+            base = part.desenhar(base, t, (255, 236, 190) if cl > 0.5 else (170, 190, 255), 0.35 + 0.3 * cl)
         quadro = Image.fromarray(base.astype(np.uint8)).convert("RGBA")
-        if not cenas:
+        if not cenas and not clipes:
             # personagem: zoom lento + balanço, iluminado pelo clima
             z = 1.0 + 0.06 * t / dur; pw, ph = int(pers.width * z), int(pers.height * z)
             p2 = pers.resize((pw, ph), Image.BILINEAR); g2 = brilho.resize((pw, ph), Image.BILINEAR)

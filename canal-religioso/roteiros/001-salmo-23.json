@@ -62,5 +62,59 @@
    "convite"
   ]
  ],
- "duracao_gancho": 3.3
+ "duracao_gancho": 3.3,
+ "cenas_ia": [
+  {
+   "id": "s1_cansado",
+   "inicio": 0.0,
+   "frames": 65,
+   "refs": [
+    "davi"
+   ],
+   "imagem": "Cinematic vertical frame in the same stylized 3D animated feature-film style as image 1. The young shepherd boy from image 1 (same face, curly reddish-brown hair, freckles, sheepskin vest over a beige tunic, rope belt, small wooden lyre) sits alone on a rock on a quiet hillside at early dawn, shoulders slumped, looking down tired and sad, the lyre resting on his lap. Soft golden mist, distant hills, warm low sun behind him. Medium shot. Keep the character's face and outfit exactly as in image 1. Composition: character in the lower two thirds, calm soft open sky or background in the upper third. No text.",
+   "movimento": "He slowly lifts his head and looks softly into the distance, a gentle breeze moves his curly hair and the grass, golden mist drifts slowly, slow cinematic push-in."
+  },
+  {
+   "id": "s2_pastor",
+   "inicio": 3.75,
+   "frames": 97,
+   "refs": [
+    "davi"
+   ],
+   "imagem": "Cinematic vertical frame in the same stylized 3D animated feature-film style as image 1. The young shepherd boy from image 1 (same face, curly reddish-brown hair, freckles, sheepskin vest over a beige tunic, rope belt, small wooden lyre) stands in a lush green pasture full of fluffy white sheep at golden hour, playing his lyre with a peaceful smile, a calm stream nearby, warm sun rays through soft clouds. Wide shot. Keep the character's face and outfit exactly as in image 1. Composition: character in the lower two thirds, calm soft open sky or background in the upper third. No text.",
+   "movimento": "He gently plays the lyre with his fingers moving on the strings, sheep graze and walk slowly around him, the grass sways in the wind, sun rays shimmer, slow camera dolly forward."
+  },
+  {
+   "id": "s3_vale",
+   "inicio": 9.3,
+   "frames": 65,
+   "refs": [
+    "davi"
+   ],
+   "imagem": "Cinematic vertical frame in the same stylized 3D animated feature-film style as image 1. The young shepherd boy from image 1 (same face, curly reddish-brown hair, freckles, sheepskin vest over a beige tunic, rope belt, small wooden lyre) walks through a dark narrow rocky valley at night holding a tall wooden shepherd's staff, cold blue moonlight, fog over the ground, tall dark cliffs on both sides, he looks ahead with quiet courage. Wide shot. Keep the character's face and outfit exactly as in image 1. Composition: character in the lower two thirds, calm soft open sky or background in the upper third. No text.",
+   "movimento": "He walks slowly forward through the dark valley leaning on his staff, fog drifts around his feet, his tunic moves in the cold wind, the camera slowly tracks backward in front of him."
+  },
+  {
+   "id": "s4_comigo",
+   "inicio": 12.85,
+   "frames": 65,
+   "refs": [
+    "jesus",
+    "davi"
+   ],
+   "imagem": "Cinematic vertical frame in the same stylized 3D animated feature-film style as the references. Night, a dark rocky valley lit by cold blue moonlight. On the right stands the man from image 1, exactly as in image 1: same face, long wavy dark brown hair, short beard, plain off-white linen tunic with the deep red sash, sandals; his hands are empty and he carries nothing. On the left stands the boy from image 2, exactly as in image 2, holding his own small wooden lyre. The man from image 1 rests his empty right hand gently on the boy's shoulder. A warm golden light glows softly around the man from image 1 and breaks the blue darkness. The boy looks up at him with relief. Medium-wide shot, both full figures in the lower two thirds, open dark sky in the upper third. No text.",
+   "movimento": "Jesus gently rests his hand on the boy's shoulder, warm golden light blooms and spreads across the dark valley pushing the fog away, the boy looks up at him with relief and a soft smile, slow push-in.",
+   "seed": 77
+  },
+  {
+   "id": "s5_amem",
+   "inicio": 15.75,
+   "frames": 97,
+   "refs": [
+    "davi"
+   ],
+   "imagem": "Cinematic vertical frame in the same stylized 3D animated feature-film style as image 1. The young shepherd boy from image 1 (same face, curly reddish-brown hair, freckles, sheepskin vest over a beige tunic, rope belt, small wooden lyre) sits on a green hillside at sunrise with white sheep around him, holding his lyre and smiling warmly straight at the camera, bright warm light, small wildflowers. Medium shot. Keep the character's face and outfit exactly as in image 1. Composition: character in the lower two thirds, calm soft open sky or background in the upper third. No text.",
+   "movimento": "He smiles warmly at the camera and gently strums his lyre, sheep move calmly around him, grass and flowers sway in the soft breeze, warm sunrise light, slow push-in."
+  }
+ ]
 }
