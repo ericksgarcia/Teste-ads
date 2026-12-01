@@ -211,8 +211,8 @@ def main(roteiro, audio, saida):
     for n in range(N):
         t = n / FPS
         if clipes:
-            k = max(i for i, (t0, _) in enumerate(clipes) if t0 <= t)
-            t0, cl = clipes[k]; base = cl.quadro(int((t - t0) * FPS))
+            k = max([i for i, (t0, _) in enumerate(clipes) if t0 <= t] or [0])
+            t0, cl = clipes[k]; base = cl.quadro(max(0, int((t - t0) * FPS)))
             if k + 1 < len(clipes) and t > clipes[k + 1][0] - XF:
                 t1, cl2 = clipes[k + 1]; a = suave((t - (t1 - XF)) / XF)
                 base = base * (1 - a) + cl2.quadro(0) * a
